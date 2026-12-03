@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SITE</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/nav.css">
+    <link rel="stylesheet" type="text/css" href="slick/slick.css"/>
+    <link rel="stylesheet" type="text/css" href="slick/slick-theme.css"/>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container" id="header">
+        <img id="ccc" src="image.png" alt="Логотип сайта">
+        <!-- Кнопка для мобильного меню -->
+        <button id="menu-toggle" aria-label="Открыть меню">&#9776;</button>
+
+        <nav id="menu1">
+            <ul>
+                <li><a class="pacifico-regular" href="#m1">Галерея</a></li>
+                <li><a class="pacifico-regular" href="#m2">О нас</a></li>
+                <li><a class="pacifico-regular" href="#m3">Продукты</a>
+                    <ul>
+                        <li><a class="pacifico-regular" href="#m3_1">Продукт 1</a></li>
+                        <li><a class="pacifico-regular" href="#m3_2">Продукт 2</a></li>
+                        <li><a class="pacifico-regular" href="#m3_3">Продукт 3</a></li>
+                        <li><a class="pacifico-regular" href="#m3_4">Продукт 4</a></li>
+                        <li><a class="pacifico-regular" href="#m3_5">Продукт 5</a></li>
+                    </ul>
+                </li>
+                <li><a class="pacifico-regular" href="#m4">Отзывы</a></li>
+                <li><a class="pacifico-regular" href="#m5">Контакты</a></li>
+            </ul>
+        </nav>
+    </div>
+
+    <div class="container" id="content">
+        <div class="carousele">
+            <div class="carousele-element"><img src="image.png" alt="Слайд 1"></div>
+            <div class="carousele-element"><img src="image.png" alt="Слайд 2"></div>
+            <div class="carousele-element"><img src="image.png" alt="Слайд 3"></div>
+            <div class="carousele-element"><img src="image.png" alt="Слайд 4"></div>
+        </div>
+    </div>
+
+    <div class="container" id="side-bar">
+        <h1>Example heading <span class="badge">New</span></h1>
+        <h2>Example heading <span class="badge">New</span></h2>
+        <h3>Example heading <span class="badge">New</span></h3>
+        <h4>Example heading <span class="badge">New</span></h4>
+        <h5>Example heading <span class="badge">New</span></h5>
+        <h6>Example heading <span class="badge">New</span></h6>
+    </div>
+
+    <div class="container" id="footer">
+        <!-- Обёртка делает iframe резиновым на любом экране -->
+        <div class="video-wrapper">
+            <iframe src="https://rutube.ru/play/embed/399bcca0ab08c853811ede5e565d429f/"
+                    allow="clipboard-write; autoplay" allowfullscreen></iframe>
+        </div>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-1.11.0.min.js"></script>
+    <script type="text/javascript" src="https://code.jquery.com/jquery-migrate-1.2.1.min.js"></script>
+    <script type="text/javascript" src="slick/slick.min.js"></script>
+    <script src="js/script.js"></script>
+    <script>
+        $(document).ready(function(){
+            $('.carousele').slick({
+                arrows: true,
+                autoplay: true,
+                autoplaySpeed: 3000,
+                dots: true,
+                adaptiveHeight: true
+            });
+
+            // Переключение мобильного меню
+            $('#menu-toggle').on('click', function(){
+                $('#menu1').toggleClass('open');
+            });
+        });
+    </script>
+</body>
+</html>ы
